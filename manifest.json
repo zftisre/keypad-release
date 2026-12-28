@@ -1,0 +1,9 @@
+{
+	"id": "keypad",
+	"name": "Keypad",
+	"version": "0.1.0",
+	"minAppVersion": "1.6.6",
+	"description": "Encrypted local password book with subscription tracking, Pegboard quick card, and Daypad renewal sync.",
+	"author": "zftisre",
+	"isDesktopOnly": false
+}
